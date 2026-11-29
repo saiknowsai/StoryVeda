@@ -17,13 +17,13 @@
 ## File Structure
 ```
 StoryVedaLocal/
-├── index.html                    ← Homepage (age-filter layout, 6 story cards, 2 active + 4 coming soon)
+├── index.html                    ← Homepage (age-filter layout, 6 story cards, 4 active + 2 coming soon)
 ├── stories by age/
 │   ├── 3-5/
 │   │   ├── the-sun-wakes-up.html     ✅ Live · Mantra (pinkish-yellow sunrise theme, 6 images)
 │   │   ├── the-sun-wakes-up/         (6 scene images)
-│   │   ├── why-the-river-sings.html  ⏳ Coming Soon
-│   │   └── why-the-river-sings/      (image-prompts.txt only)
+│   │   ├── why-the-river-sings.html  ✅ Live · Nature (teal/silver theme, 4 images)
+│   │   └── why-the-river-sings/      (4 scene images + prompts)
 │   ├── 6-8/
 │   │   ├── the-boy-who-shared-his-last-roti.html  ✅ Live
 │   │   ├── the-boy-who-shared-his-last-roti/      (4 scene images + prompts)
@@ -47,15 +47,15 @@ StoryVedaLocal/
 - Homepage sections: `#home`, `#why`, `#stories`, `#about`, `#connect`
 - Story nav back-links: `../../index.html#stories`
 - Subscribe link: `index.html#connect`
-- Sun Wakes Up, The Boy Who Shared His Only Roti and Arjuna's Doubt are clickable; others marked "Coming Soon"
+- Sun Wakes Up, Why the River Sings, The Boy Who Shared His Only Roti and Arjuna's Doubt are clickable; others marked "Coming Soon"
 
-## Live Stories (3/6)
+## Live Stories (4/6)
 1. **The Sun Wakes Up** — Mantra · ages 3-6 · Gayatri Mantra · gratitude · pinkish-yellow sunrise theme · 6 cinematic images
-2. **The Boy Who Shared His Only Roti** — Values · ages 5-8 · generosity · saffron/amber theme · 4 image slots prepared, images pending
-3. **Arjuna's Doubt** — Mahabharata · ages 7-10 · courage · deep purple/gold theme · 5 cinematic images
+2. **Why the River Sings** — Nature · ages 4-7 · Ganga · love/care/sacred earth · teal/silver theme · 4 images
+3. **The Boy Who Shared His Only Roti** — Values · ages 5-8 · generosity · saffron/amber theme · 4 images
+4. **Arjuna's Doubt** — Mahabharata · ages 7-10 · courage · deep purple/gold theme · 5 cinematic images
 
-## Coming Soon (3/6)
-4. **Why the River Sings** — Nature · ages 4-7 · Ganga · creation (on hold)
+## Coming Soon (2/6)
 5. **Prahlad and the Pillar of Fire** — Puranas · ages 6-10 · faith
 6. **King Harishchandra's Promise** — Dharma · ages 8-10 · truth
 
@@ -64,9 +64,11 @@ StoryVedaLocal/
 - Arjuna uses spaces in filenames: `scene1-armies final.jpg` etc.
 - Sun uses hyphens: `scene1-tiptoe.jpg` etc.
 - Roti uses hyphens: `scene1-dusty-road.jpg`, `scene2-old-woman.jpg`, `scene3-squirrel-jamuns.jpg`, `scene4-daadima-door.jpg`
+- River uses hyphens: `scene1-river-hum.jpg`, `scene2-lost-horse.jpg`, `scene3-ganga-descends.jpg`, `scene4-indu-listens.jpg`
 
 ## Notes
 - Root-level `arjunas-doubt.html`, `sun-wakes-up.html`, `Arjunas-Doubt/`, `Sun-Wakes-Up/` are legacy — kept in git for reference
+- Old root-level River copies and `storyveda-river-update/` were removed after the 2026 rewrite; the old version remains in git history
 - Original full index.html is in `archive/`
 - User is in India, prefers free/low-cost tools
 - Static HTML project (no build tools, no frameworks)

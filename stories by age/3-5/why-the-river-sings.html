@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Why the River Sings — A StoryVeda tale for ages 4–7 about a little girl who learns to listen. A gentle story of wonder, gratitude, and the song that flows through all of nature.">
+<meta name="description" content="Why the River Sings — A StoryVeda tale for ages 4–7. Indu learns how Ganga came down from the sky to bring peace to a family and life to the earth.">
 <title>Why the River Sings | StoryVeda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -147,14 +147,16 @@
 
   /* ILLUSTRATED MOMENT */
   .story-moment {
-    border-radius: var(--radius); padding: 3rem 2rem;
-    text-align: center; margin: 2.5rem 0;
-    background: linear-gradient(135deg, #0a3a4a 0%, #0a8a8a 100%);
-    border: 1px solid rgba(160,224,224,0.2);
+    text-align: center; margin: 2rem 0;
   }
-  .story-moment .moment-emoji { font-size: 5rem; display: block; margin-bottom: 1rem; }
-  .story-moment img { width: 100%; max-width: 500px; border-radius: 16px; margin-bottom: 1rem; box-shadow: 0 4px 20px rgba(0,0,0,0.3); height: auto; }
-  .story-moment p { color: rgba(255,255,255,0.7); font-size: 0.9rem; font-style: italic; max-width: 400px; margin: 0 auto; }
+  .story-moment.image-missing {
+    border-radius: var(--radius); padding: 1.5rem;
+    background: linear-gradient(135deg, #e0f4f4 0%, #f2fbfb 100%);
+    border: 1px solid rgba(10,138,138,0.18);
+  }
+  .story-moment img { width: 100%; max-width: 100%; border-radius: 16px; display: block; margin: 0 auto; box-shadow: 0 6px 24px rgba(8,58,74,0.18); height: auto; }
+  .story-moment .illustration-note { display: none; color: rgba(10,70,80,0.75); font-size: 0.95rem; font-style: italic; max-width: 420px; margin: 0 auto; line-height: 1.6; }
+  .story-moment.image-missing .illustration-note { display: block; }
 
   /* VALUE LEARNED */
   .value-box {
@@ -273,13 +275,13 @@
   <div class="hero-water-bg" aria-hidden="true">🌊</div>
   <div class="story-badge">🌊 Nature</div>
   <h1>Why the River <em>Sings</em></h1>
-  <p class="tagline">A little girl named Kavya asked the river why it was so quiet. But the river was not quiet at all — no one had ever stopped to listen.</p>
+  <p class="tagline">Indu heard a hum in the river every morning. Amma said it was Ganga's song — the song of a river who came down to bring one family peace, and stayed to bring life to all.</p>
   <div class="story-meta-chips">
     <span class="meta-chip">Ages 4–7</span>
-    <span class="meta-chip">📖 6 min read</span>
+    <span class="meta-chip">📖 4–5 min read</span>
     <span class="meta-chip">✦ Wonder</span>
     <span class="meta-chip">✦ Gratitude</span>
-    <span class="meta-chip">✦ Listening</span>
+    <span class="meta-chip">✦ Care</span>
   </div>
 </div>
 
@@ -289,78 +291,93 @@
   <!-- Scene 1 -->
   <div class="story-section">
     <div class="scene-label">Scene one</div>
-    <h2>The River That Was Quiet</h2>
-    <p>Long ago, the river did not sing.</p>
-    <p>She flowed quietly — past the rocks, past the roots, past the sleeping kingfisher — without a single sound.</p>
-    <p>The forest was silent. And the river was the most silent of all.</p>
+    <h2>The Hum in the Water</h2>
+    <p>Indu sat by the river at dawn. The water slipped over the stones.</p>
+    <p>Gurgle. Rush. Whisper. Hum.</p>
+    <p>"Are you singing?" she asked.</p>
+    <p>The river only sparkled. So Indu asked her mother, whom she called Amma. "Amma, why does the river sing?"</p>
+    <p>Amma sat beside her and listened too. "Yes," she said softly. "Ganga is singing. Her song has a story."</p>
+    <p>Indu leaned closer. "Tell me," she said.</p>
   </div>
 
   <div class="story-moment">
-    <span class="moment-emoji">🟡</span>
-    <p>[Image generation prompt: A gentle Indian river at early morning, smooth silver-blue water flowing between mossy rocks, mist rising from the surface, tall reeds on the banks, a small kingfisher perched on a stone, soft dawn light, no people yet, children's book watercolour illustration in cool periwinkle and silver with warm golden sunrise touches, peaceful and ethereal mood, no text]</p>
+    <img src="why-the-river-sings/scene1-river-hum.jpg" alt="Indu sitting by an Indian river at dawn, listening as water slips over the stones" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+    <p class="illustration-note">Illustration: Indu hears a hum in the river at dawn.</p>
   </div>
 
   <!-- Scene 2 -->
   <div class="story-section">
     <div class="scene-label">Scene two</div>
-    <h2>The Little Girl Who Asked Why</h2>
-    <p>A little girl named Kavya came to the river every day.</p>
-    <p>She would sit at the edge and trail her fingers in the water.</p>
-    <p>One morning she asked: "River, why don't you sing? The wind sings. The crickets sing. Even Amma sings when she makes chai. Why are you silent?"</p>
-    <p>The river shimmered. But said nothing.</p>
+    <h2>The Lost Horse</h2>
+    <p>Long, long ago, a king named Sagara let a white horse roam free. When it came home, a great celebration would begin.</p>
+    <p>But the horse vanished. Indra, king of the gods, had quietly led it away to a hidden world below the earth. Sagara sent his sixty thousand sons to look for it. They searched forests and mountains, then dug a deep path down to that hidden world.</p>
+    <p>At last they found the horse grazing beside a wise sage named Kapila, who was sitting very still in prayer.</p>
+    <p>"Have you taken our father's horse?" the princes shouted. They forgot to be gentle. Kapila's eyes flashed with light, and the princes became a heap of grey ashes.</p>
+    <p>Their family waited and waited. The princes could not rest until Ganga's holy water touched them.</p>
   </div>
 
   <div class="story-moment">
-    <span class="moment-emoji">🟠</span>
-    <p>[Image generation prompt: A small Indian girl around 5 years old with two plaits and a bright pink frock sitting at the edge of a river, trailing her fingers in the water, looking at it with wide curious eyes, butterflies nearby, wildflowers on the bank, warm mid-morning dappled light, soft flat watercolour children's book style, joyful and wondering mood, lush greens and pinks, no text]</p>
+    <img src="why-the-river-sings/scene2-lost-horse.jpg" alt="A white horse grazing beside a wise sage in a hidden world below the earth while young princes search for it" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+    <p class="illustration-note">Illustration: Sagara's sons find the lost horse beside the sage Kapila.</p>
   </div>
 
   <!-- Scene 3 -->
   <div class="story-section">
     <div class="scene-label">Scene three</div>
-    <h2>The River Remembers</h2>
-    <p>That night, Kavya dreamed.</p>
-    <p>She saw the river — but not just the small part near her home. She saw where it began, high up in the cold white mountains, a tiny trickle from a melting glacier.</p>
-    <p>She saw it grow. She saw animals drink from it. Farmers sing to it. Grandmothers fill brass pots from it. Fish leap inside it.</p>
-    <p>She saw a hundred villages, and the river running through every single one like a silver thread holding them together.</p>
+    <h2>Ganga Comes Down</h2>
+    <p>Years later, a prince from Sagara's family, Bhagiratha, grew up to be a kind king. When he heard that his ancestors — the elders in his family from long ago — were still waiting, he went to the snowy mountains to pray.</p>
+    <p>Ganga, the river in the sky, appeared to him. "I will come down," she said, "but my fall is too strong for the earth. I need a gentle path."</p>
+    <p>Bhagiratha asked Lord Shiva for help. Shiva caught Ganga in his long, tangled hair and let her slip out in soft little streams.</p>
+    <p>Ganga followed Bhagiratha down. She flowed over the grey ashes of those long-ago princes, and at last their waiting was over. They were at peace.</p>
+    <p>Then she went on. Trickle, trickle, rush! Deer bent to drink. Farmers filled their fields. Grandmothers dipped brass pots. Children laughed at the splash. Wherever Ganga flowed, seeds woke up and the earth turned green.</p>
+    <p>All the while she sang: gurgle, rush, whisper, hum. She had come to help one family. Now she helped everyone.</p>
   </div>
 
   <div class="story-moment">
-    <span class="moment-emoji">🔵</span>
-    <p>[Image generation prompt: A dreamlike sequence showing the same Indian river flowing through different landscapes, past a mountain with snow-capped peaks, through a forest where animals drink from its banks, past a village where women fill clay pots, a farmer irrigating fields, children splashing, fish leaping, all in soft circular vignette panels flowing from top to bottom, watercolour children's book illustration in blue-green and gold, sense of journey and abundance, no text]</p>
+    <img src="why-the-river-sings/scene3-ganga-descends.jpg" alt="Ganga falling gently from the sky into Shiva's long hair, then flowing down a mountain with Bhagiratha watching" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+    <p class="illustration-note">Illustration: Ganga comes down gently and brings peace to Bhagiratha's ancestors.</p>
   </div>
 
   <!-- Scene 4 -->
   <div class="story-section">
     <div class="scene-label">Scene four</div>
-    <h2>The Song She Learns to Hear</h2>
-    <p>The next morning, Kavya sat by the river again.</p>
-    <p>She didn't trail her fingers this time. She just sat very, very still. And listened.</p>
-    <p>And then she heard it.</p>
+    <h2>Indu Listens</h2>
+    <p>The next morning, Indu sat by the river again. This time she did not ask anything. She just sat very still.</p>
     <p>Gurgle. Rush. Whisper. Hum.</p>
-    <p>The river was singing all along. She just hadn't been quiet enough to hear it.</p>
-    <p>She laughed — a surprised, delighted laugh — and the river seemed to laugh with her.</p>
+    <p>Now she knew the words behind the sound.</p>
+    <p>"Ganga sings because her water wakes the earth," Indu said. "It feeds the deer, the fields and us."</p>
+    <p>Indu folded her hands. Amma folded hers too. Together they bowed and prayed to the river.</p>
+    <p>"You came down to help one family," Indu whispered. "Thank you for caring for ours too."</p>
+    <p>Amma touched her shoulder. "She still sings for us," she said. "We only need to listen — and take care of her."</p>
+    <p>Indu promised never to waste water and to keep the riverbank clean. The river went on singing — for her, and for everyone.</p>
   </div>
 
   <div class="story-moment">
-    <span class="moment-emoji">🌸</span>
-    <p>[Image generation prompt: Same small Indian girl at the river's edge at sunrise, eyes closed and smiling, head slightly tilted as if listening, the water flowing gently around smooth stones creating tiny ripples, a soft golden light on her face, birds reflected in the water, children's book watercolour style, warm gold and silver-blue palette, joyful stillness, no text]</p>
+    <img src="why-the-river-sings/scene4-indu-listens.jpg" alt="Indu and Amma sitting by the river at sunrise with folded hands, bowing in prayer" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+    <p class="illustration-note">Illustration: Indu and Amma bow to the river with folded hands.</p>
   </div>
 
   <!-- MANTRA -->
   <div class="nature-quote">
-    <span class="devanagari">ॐ गं गङ्गायै नमः</span>
-    <p class="translation">"Salutations to the sacred Ganga — the river that purifies and nourishes all life. Rivers are considered sacred in Vedic tradition — alive, wise, and worthy of gratitude."</p>
+    <span class="devanagari">ॐ गङ्गायै नमः</span>
+    <p class="translation">"Om. I bow to Mother Ganga."</p>
+  </div>
+
+  <!-- VALUE LEARNED -->
+  <div class="value-box">
+    <span class="value-tag">The little lesson</span>
+    <h3>Listen. Give thanks. Take care.</h3>
+    <p>A gift that keeps giving is worth protecting.</p>
   </div>
 
   <!-- REFLECT -->
   <div class="reflect-box">
     <h3>💬 Talk About It Together</h3>
     <ul>
-      <li>🌊 Have you ever heard a river, rain, or the wind make a sound that felt almost like music? What did it sound like?</li>
-      <li>👂 Kavya had to get very quiet to hear the river's song. What is something you've only noticed when you were really still and paying attention?</li>
-      <li>🌿 The river gave water to animals, farmers, grandmothers, and children. Can you think of something in nature that quietly helps everyone, without asking for anything?</li>
-      <li>💧 In India, rivers are treated like living beings. Do you think rivers have feelings? What do you think this river felt when Kavya finally listened?</li>
+      <li>🌊 Bhagiratha prayed for many years to help his family. Who is someone you would do something kind for?</li>
+      <li>👂 Indu heard the hum only after she sat still. What is a sound in nature you hear when you are quiet?</li>
+      <li>🌱 Ganga gave water to animals, fields and families. What is something you use every day that comes from nature?</li>
+      <li>💧 Indu promised to take care of the river. What is one small way you could care for water today?</li>
     </ul>
   </div>
 
@@ -391,32 +408,32 @@
 <script>
 const quizData = [
   {
-    q: "What did the river NOT do at the beginning of the story?",
-    opts: ["Flow", "Sing", "Shimmer", "Sparkle"],
+    q: "Who told Indu the story of Ganga?",
+    opts: ["Amma", "A squirrel", "The kingfisher", "A farmer"],
+    correct: 0
+  },
+  {
+    q: "Why did Bhagiratha ask Ganga to come to earth?",
+    opts: ["To find a missing boat", "To make the mountains move", "To fill a treasure chest", "To bring peace to his ancestors"],
+    correct: 3
+  },
+  {
+    q: "Where did Ganga flow before she came to earth?",
+    opts: ["Under the ground", "Inside a well", "In the sky", "In a dark cave"],
+    correct: 2
+  },
+  {
+    q: "How did Shiva help Ganga come down gently?",
+    opts: ["He built a bridge", "He caught her in his long hair", "He shouted to her", "He covered her with a cloth"],
     correct: 1
   },
   {
-    q: "What was the little girl's name?",
-    opts: ["Meera", "Kavya", "Ganga", "Anjali"],
-    correct: 1
-  },
-  {
-    q: "What did Kavya see in her dream?",
-    opts: ["A mountain made of gold", "The river's journey from the mountains through villages", "A talking fish", "The ocean"],
-    correct: 1
-  },
-  {
-    q: "How did Kavya finally hear the river's song?",
-    opts: ["She asked louder", "She got very still and listened carefully", "She sang to the river first", "Her grandmother taught her"],
-    correct: 1
-  },
-  {
-    q: "What does the river teach us?",
-    opts: ["To be loud so people notice us", "To flow without stopping and give without asking", "To stay quiet forever", "To keep everything to ourselves"],
-    correct: 1
+    q: "What did Indu promise to do?",
+    opts: ["Take care of the river and not waste water", "Never sit by the river again", "Teach the fish to sing", "Move the river to her garden"],
+    correct: 0
   }
 ];
-const emojis = ['🟡', '🟠', '🔵', '🌸', '🌊'];
+const emojis = ['🌊', '👂', '🏔️', '🎶', '💧'];
 let answered = [];
 
 function renderQuiz() {
@@ -473,7 +490,7 @@ function checkQuizComplete() {
   if (correct === total) {
     result.classList.add('perfect', 'show');
     title.textContent = '🎉 Perfect! All correct!';
-    msg.textContent = 'You listened so well! Kavya would be proud of you. 🌊';
+    msg.textContent = 'You listened so well! Indu would be proud of you. 🌊';
   } else if (correct >= 3) {
     result.classList.add('good', 'show');
     title.textContent = `🌟 ${correct}/${total} — Great job!`;

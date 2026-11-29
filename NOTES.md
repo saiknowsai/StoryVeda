@@ -11,8 +11,8 @@ StoryVedaLocal/
 │   ├── 3-5/
 │   │   ├── the-sun-wakes-up.html     ✅ Live
 │   │   ├── the-sun-wakes-up/         (6 images)
-│   │   ├── why-the-river-sings.html  ⏳ Coming Soon
-│   │   └── why-the-river-sings/      (prompts only)
+│   │   ├── why-the-river-sings.html  ✅ Live
+│   │   └── why-the-river-sings/      (4 scene images + prompts)
 │   ├── 6-8/
 │   │   ├── the-boy-who-shared-his-last-roti.html  ✅ Live
 │   │   ├── the-boy-who-shared-his-last-roti/      (4 scene images + prompts)
@@ -35,7 +35,7 @@ StoryVedaLocal/
 - **Arjuna's Doubt**: Deep purple/gold cinematic palette
 - **Images**: Generated via Google Flow, stored in story's image folder, referenced with relative paths
 - **Text under images**: Enlarged font (1.05rem) for important dialogue placed inside story-moment divs
-- **Homepage**: Sun, Roti and Arjuna are clickable; 3 others show "Coming Soon" badge
+- **Homepage**: Sun, River, Roti and Arjuna are clickable; 2 others show "Coming Soon" badge
 
 ## Tech Stack
 - Static HTML + inline CSS + vanilla JS
@@ -49,7 +49,7 @@ StoryVedaLocal/
 | # | Story | Category | Ages | Status | Notes |
 |---|-------|----------|------|--------|-------|
 | 1 | The Sun Wakes Up | Mantra | 3-6 | ✅ Live | 6 images, pinkish-yellow theme |
-| 2 | Why the River Sings | Nature | 4-7 | ⏳ Coming Soon | Prompts ready |
+| 2 | Why the River Sings | Nature | 4-7 | ✅ Live | 4 images, Indu + Amma, Ganga descent via Bhagiratha and Shiva |
 | 3 | The Boy Who Shared His Only Roti | Values | 5-8 | ✅ Live | 4 images, saffron/amber theme |
 | 4 | Prahlad and the Pillar of Fire | Puranas | 6-10 | ⏳ Coming Soon | Prompts ready |
 | 5 | Arjuna's Doubt | Mahabharata | 7-10 | ✅ Live | 5 images, cinematic theme |
@@ -77,7 +77,14 @@ StoryVedaLocal/
 - Quiz Q1 now asks what Gopal's mother packed, so jamuns are not also a correct answer; talk question 2 now asks who the child would save something special for
 - 4 final images added with the exact filenames; all four verified loading at 2752×1536 with no caption fallbacks showing
 
+## Recent Changes (November 29, 2026)
+- Why the River Sings: full rewrite with Indu and Amma, the Amar Chitra Katha Ganga descent (Sagara's sons, Kapila, Bhagiratha, Shiva's hair), and a clear answer to why Ganga sings
+- Hero blurb aligned with the story: "love, care and the sacred earth"; ages 4–7; read time 4–5 min
+- Mantra corrected to `ॐ गङ्गायै नमः` with the translation "Om. I bow to Mother Ganga."
+- 4 final images added and verified loading; Scene 4 shows Indu and Amma folding hands in prayer to the river
+- Old Kavya version, root-level River duplicate and untracked River update folder removed
+
 ## Next Tasks
-1. Generate images for Prahlad and Harishchandra; River is on hold
+1. Generate images for Prahlad and Harishchandra
 2. Insert images and activate those homepage cards
 3. Add audio (TTS) — Google Cloud TTS free tier or OpenAI TTS discussed
