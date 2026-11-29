@@ -25,8 +25,8 @@ StoryVedaLocal/
 │   │   ├── why-the-river-sings.html  ⏳ Coming Soon
 │   │   └── why-the-river-sings/      (image-prompts.txt only)
 │   ├── 6-8/
-│   │   ├── the-boy-who-shared-his-last-roti.html  ⏳ Coming Soon
-│   │   ├── the-boy-who-shared-his-last-roti/      (image-prompts.txt only)
+│   │   ├── the-boy-who-shared-his-last-roti.html  ✅ Live
+│   │   ├── the-boy-who-shared-his-last-roti/      (4 scene images + prompts)
 │   │   ├── prahlad-and-the-pillar-of-fire.html    ⏳ Coming Soon
 │   │   └── prahlad-and-the-pillar-of-fire/        (image-prompts.txt only)
 │   └── 9-10/
@@ -47,15 +47,15 @@ StoryVedaLocal/
 - Homepage sections: `#home`, `#why`, `#stories`, `#about`, `#connect`
 - Story nav back-links: `../../index.html#stories`
 - Subscribe link: `index.html#connect`
-- Only Sun Wakes Up and Arjuna's Doubt are clickable; others marked "Coming Soon"
+- Sun Wakes Up, The Boy Who Shared His Only Roti and Arjuna's Doubt are clickable; others marked "Coming Soon"
 
-## Live Stories (2/6)
+## Live Stories (3/6)
 1. **The Sun Wakes Up** — Mantra · ages 3-6 · Gayatri Mantra · gratitude · pinkish-yellow sunrise theme · 6 cinematic images
-2. **Arjuna's Doubt** — Mahabharata · ages 7-10 · courage · deep purple/gold theme · 5 cinematic images
+2. **The Boy Who Shared His Only Roti** — Values · ages 5-8 · generosity · saffron/amber theme · 4 image slots prepared, images pending
+3. **Arjuna's Doubt** — Mahabharata · ages 7-10 · courage · deep purple/gold theme · 5 cinematic images
 
-## Coming Soon (4/6)
-3. **Why the River Sings** — Nature · ages 4-7 · Ganga · creation
-4. **The Boy Who Shared His Last Roti** — Values · ages 5-8 · generosity
+## Coming Soon (3/6)
+4. **Why the River Sings** — Nature · ages 4-7 · Ganga · creation (on hold)
 5. **Prahlad and the Pillar of Fire** — Puranas · ages 6-10 · faith
 6. **King Harishchandra's Promise** — Dharma · ages 8-10 · truth
 
@@ -63,6 +63,7 @@ StoryVedaLocal/
 - `scene{N}-{description}.jpg` — one per scene, stored in story's image folder
 - Arjuna uses spaces in filenames: `scene1-armies final.jpg` etc.
 - Sun uses hyphens: `scene1-tiptoe.jpg` etc.
+- Roti uses hyphens: `scene1-dusty-road.jpg`, `scene2-old-woman.jpg`, `scene3-squirrel-jamuns.jpg`, `scene4-daadima-door.jpg`
 
 ## Notes
 - Root-level `arjunas-doubt.html`, `sun-wakes-up.html`, `Arjunas-Doubt/`, `Sun-Wakes-Up/` are legacy — kept in git for reference

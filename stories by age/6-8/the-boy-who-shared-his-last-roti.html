@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="The Boy Who Shared His Last Roti — A StoryVeda tale for ages 5–8 about generosity. A young boy named Arjun learns that sharing even your last roti fills the heart more than the belly.">
-<title>The Boy Who Shared His Last Roti | StoryVeda</title>
+<meta name="description" content="The Boy Who Shared His Only Roti — A StoryVeda tale for ages 5–8 about generosity. Gopal walks alone to his grandmother's house with one roti, and discovers what giving really feels like.">
+<title>The Boy Who Shared His Only Roti | StoryVeda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Nunito:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
@@ -143,14 +143,16 @@
 
   /* ILLUSTRATED MOMENT */
   .story-moment {
-    border-radius: var(--radius); padding: 3rem 2rem;
-    text-align: center; margin: 2.5rem 0;
-    background: linear-gradient(135deg, #4a1a0a 0%, #c06030 100%);
-    border: 1px solid rgba(255,232,208,0.2);
+    text-align: center; margin: 2rem 0;
   }
-  .story-moment .moment-emoji { font-size: 5rem; display: block; margin-bottom: 1rem; }
-  .story-moment img { width: 100%; max-width: 500px; border-radius: 16px; margin-bottom: 1rem; box-shadow: 0 4px 20px rgba(0,0,0,0.3); height: auto; }
-  .story-moment p { color: rgba(255,255,255,0.7); font-size: 0.9rem; font-style: italic; max-width: 400px; margin: 0 auto; }
+  .story-moment.image-missing {
+    border-radius: var(--radius); padding: 1.5rem;
+    background: linear-gradient(135deg, #fff0dd 0%, #fdf6e6 100%);
+    border: 1px solid rgba(192,96,48,0.18);
+  }
+  .story-moment img { width: 100%; max-width: 100%; border-radius: 16px; display: block; margin: 0 auto; box-shadow: 0 6px 24px rgba(74,26,10,0.18); height: auto; }
+  .story-moment .illustration-note { display: none; color: rgba(90,50,20,0.75); font-size: 0.95rem; font-style: italic; max-width: 420px; margin: 0.75rem auto 0; line-height: 1.6; }
+  .story-moment.image-missing .illustration-note { display: block; }
 
   /* VALUE LEARNED */
   .value-box {
@@ -267,11 +269,11 @@
   <div class="hero-pattern"></div>
   <div class="hero-glow"></div>
   <div class="story-badge">🌳 Values</div>
-  <h1>The Boy Who Shared His <em>Last Roti</em></h1>
-  <p class="tagline">A young boy named Arjun walked a long road with only one roti to his name. What he gave away came back — not as food, but as something far greater.</p>
+  <h1>The Boy Who Shared His <em>Only Roti</em></h1>
+  <p class="tagline">Gopal is walking to his grandmother's house alone for the first time. He has one roti, a long road, and a day full of surprises.</p>
   <div class="story-meta-chips">
     <span class="meta-chip">Ages 5–8</span>
-    <span class="meta-chip">📖 8 min read</span>
+    <span class="meta-chip">📖 4–5 min read</span>
     <span class="meta-chip">✦ Generosity</span>
     <span class="meta-chip">✦ Seva</span>
     <span class="meta-chip">✦ Gratitude</span>
@@ -285,89 +287,102 @@
   <div class="story-section">
     <div class="scene-label">Scene one</div>
     <h2>The Long, Dusty Road</h2>
-    <p>Arjun had been walking since morning.</p>
-    <p>His village was far behind him, and his grandmother's house was still far ahead. In his little bundle, he had just one thing left to eat — one roti, wrapped in a banana leaf, that his mother had packed with love.</p>
+    <p>Gopal had been walking since morning. He was going to see his grandmother — he called her Daadima — and he was going alone for the very first time.</p>
+    <p>His village was far behind him, and Daadima's house was still far ahead. In his little cloth bag, he had just one thing left to eat — one roti, wrapped in a banana leaf, that his mother had packed with love.</p>
     <p>"Save it for when you are very hungry," she had said.</p>
-    <p>Arjun patted the bundle. He was already hungry. But he kept walking.</p>
+    <p>Gopal patted the bag. He was already hungry. But he kept walking.</p>
   </div>
 
   <div class="story-moment">
-    <span class="moment-emoji">🟡</span>
-    <p>[Image generation prompt: Warm golden-hour Indian village landscape, a young boy around 7 years old with dark eyes and simple cotton kurta, walking barefoot along a dusty ochre path lined with neem trees, carrying a small cloth bundle tied at the end of a stick, expression hopeful and gentle, style flat illustrated children's book with soft watercolour textures, rich saffron and terracotta palette, no text]</p>
+    <img src="the-boy-who-shared-his-last-roti/scene1-dusty-road.jpg" alt="Gopal walking barefoot along a dusty village road at golden hour, carrying a small cloth bag" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+    <p class="illustration-note">Illustration: Gopal on the long, dusty road to Daadima's house.</p>
   </div>
 
   <!-- Scene 2 -->
   <div class="story-section">
     <div class="scene-label">Scene two</div>
     <h2>The Old Woman Under the Tree</h2>
-    <p>Under a wide peepal tree, Arjun saw an old woman sitting alone. Her sari was dusty and her hands shook.</p>
+    <p>Under a wide peepal tree, Gopal saw an old woman sitting alone. Her sari was dusty and her hands shook.</p>
     <p>"Beta," she said softly, "I have not eaten since yesterday. My legs gave up on me here."</p>
-    <p>Arjun stopped.</p>
+    <p>Gopal stopped.</p>
+    <p>His tummy rumbled. But her hands were shaking.</p>
     <p>He thought about his one roti. He thought about how hungry he was. He thought about how far he still had to go.</p>
-    <p>Then he opened his bundle.</p>
+    <p>Then he opened his little cloth bag.</p>
     <p>"Please take it," he said. "My mother made it this morning. It is still a little warm."</p>
+    <p>The old woman took it in both hands. "Beta," she whispered, "may your road be kind to you." She began to eat, and Gopal saw her shoulders relax.</p>
+    <p>Gopal said goodbye and went on his way. The sun climbed higher, and the road grew dusty and long.</p>
   </div>
 
   <div class="story-moment">
-    <span class="moment-emoji">🟠</span>
-    <p>[Image generation prompt: An elderly Indian woman with a white saree and silver bangles sitting under a large peepal tree, looking tired and frail, a clay pot beside her, dappled afternoon light filtering through leaves, a young boy approaching with curiosity and care, soft watercolour children's book illustration, warm amber and sage green tones, gentle and compassionate mood, no text]</p>
+    <img src="the-boy-who-shared-his-last-roti/scene2-old-woman.jpg" alt="An old woman resting under a shady peepal tree as Gopal approaches with care" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+    <p class="illustration-note">Illustration: the old woman under the peepal tree.</p>
   </div>
 
   <!-- Scene 3 -->
   <div class="story-section">
     <div class="scene-label">Scene three</div>
-    <h2>The Gift That Came Back</h2>
-    <p>Arjun sat under the tree to rest his tired feet. His stomach growled. He had nothing left.</p>
-    <p>Then — plop! A ripe berry landed in his lap.</p>
-    <p>He looked up. A little squirrel sat on a branch, tilting its head at him.</p>
-    <p>Then another berry. And another.</p>
-    <p>Soon, there were berries enough for a meal. Sweet, juicy, and cool.</p>
-    <p>Arjun laughed. He did not know if the squirrel understood kindness. But somehow, it felt like the world was saying: well done.</p>
+    <h2>The Jamun Tree</h2>
+    <p>Gopal walked on until his feet ached. Farther down the road, he found another tree. He sat down in its shade to rest. His stomach growled. He had nothing left.</p>
+    <p>He did not wish the roti back. Giving it away had made his heart feel light, even though his tummy was empty.</p>
+    <p>Then — plop! Something small and round fell into his lap.</p>
+    <p>He picked it up. It was soft, and its juice turned his fingers purple.</p>
+    <p>He looked up. A jamun tree hung over him, heavy with fruit.</p>
+    <p>A little squirrel sat on a branch, tilting its head at him.</p>
+    <p>Then another fruit. And another.</p>
+    <p>Soon the ground under the tree was dotted with them.</p>
+    <p>Gopal was unsure, but he was very hungry. He took a small bite.</p>
+    <p>It was sweet and juicy, and his tongue turned purple too. Gopal laughed.</p>
+    <p>He ate until he was full.</p>
+    <p>Then he filled his little cloth bag with the rest.</p>
+    <p>"For Daadima," he said to the squirrel.</p>
+    <p>His tongue stayed purple all the way there.</p>
   </div>
 
   <div class="story-moment">
-    <span class="moment-emoji">🔴</span>
-    <p>[Image generation prompt: Same young Indian boy sitting under the peepal tree resting, a small brown squirrel approaching him holding a wild berry in its mouth, golden late afternoon light, nearby a flowering champa tree drops blossoms at his feet, sense of quiet wonder and magic, soft flat children's book watercolour illustration, amber warm tones with touches of pink and green, joyful and peaceful atmosphere, no text]</p>
+    <img src="the-boy-who-shared-his-last-roti/scene3-squirrel-jamuns.jpg" alt="A squirrel dropping jamuns to Gopal as he fills his little cloth bag under the jamun tree" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+    <p class="illustration-note">Illustration: the squirrel drops jamuns, and Gopal fills his bag.</p>
   </div>
 
   <!-- Scene 4 -->
   <div class="story-section">
     <div class="scene-label">Scene four</div>
-    <h2>Grandmother's Door</h2>
-    <p>Arjun reached his grandmother's house just as the stars were coming out.</p>
+    <h2>Daadima's Door</h2>
+    <p>Gopal reached Daadima's house just as the stars were coming out.</p>
     <p>She pulled him into a hug that smelled like cardamom and old stories.</p>
-    <p>"You look well, my child," she said, holding his face. "And happy."</p>
-    <p>"I am, Patti," Arjun said.</p>
-    <p>He did not tell her about the roti straight away. He just smiled.</p>
-    <p>Some things are too full to fit in words.</p>
+    <p>"You look tired, my child," she said. "Tell me about your journey."</p>
+    <p>Gopal told her everything — the old woman, the roti, and the squirrel with the jamuns.</p>
+    <p>He opened his little cloth bag. "I brought you something, Daadima." The bag was full of shiny purple jamuns.</p>
+    <p>Daadima laughed. "And I see you've already tried some!"</p>
+    <p>Gopal stuck out his purple tongue.</p>
+    <p>Daadima held his face in her hands. "Serving someone without wanting anything back — that is the best kind of giving," she said. "You carried more than a roti today, Gopal. You carried a kind heart."</p>
   </div>
 
   <div class="story-moment">
-    <span class="moment-emoji">🌸</span>
-    <p>[Image generation prompt: A cosy Indian village home at twilight, warm oil lamp glowing in the doorway, a plump elderly woman in a yellow saree with open arms welcoming a young boy who is running toward her, marigold garlands on the door frame, fireflies beginning to appear in the garden, soft watercolour children's book illustration, deep turmeric yellow and indigo evening palette, feeling of homecoming and love, no text]</p>
+    <img src="the-boy-who-shared-his-last-roti/scene4-daadima-door.jpg" alt="Gopal holding out his open little cloth bag of jamuns to Daadima at her twilight doorway" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+    <p class="illustration-note">Illustration: Gopal brings Daadima a bag of jamuns.</p>
   </div>
 
   <!-- MANTRA -->
   <div class="wisdom-quote">
     <span class="devanagari">दातव्यमिति यद्दानं दीयतेऽनुपकारिणे।<br>देशे काले च पात्रे च तद्दानं सात्त्विकं स्मृतम्।।</span>
-    <p class="translation">"The gift that is given simply because it is right to give — to one who cannot return it, at the right place, time, and to the right person — that is the highest, purest giving." — Bhagavad Gita 17.20</p>
+    <p class="translation">"A gift given freely, with no wish for anything back, is the purest giving." — Bhagavad Gita 17.20</p>
   </div>
 
   <!-- REFLECT -->
   <div class="reflect-box">
     <h3>💬 Talk About It Together</h3>
     <ul>
-      <li>🌾 Arjun gave away his last roti. That's the hardest kind of sharing. Have you ever shared something you really didn't want to part with? How did it feel after?</li>
-      <li>🐿️ Do you think the squirrel knew Arjun had been kind? Or was it just a coincidence? What do you believe?</li>
+      <li>🌾 Gopal gave away his only roti. That's the hardest kind of sharing. Have you ever shared something you really didn't want to part with? How did it feel after?</li>
+      <li>🫐 Gopal saved some jamuns for Daadima, even after a long, hungry day. Who would you save something special for?</li>
       <li>🙏 Seva means serving others without wanting anything back. Can you think of one small seva you could do today — at home, at school, or anywhere?</li>
-      <li>🍃 Arjun's mother packed the roti "with love." What is something someone has given you that felt full of love, even if it was small?</li>
+      <li>🍃 Gopal's mother packed the roti "with love." What is something someone has given you that felt full of love, even if it was small?</li>
     </ul>
   </div>
 
   <!-- QUIZ -->
   <div class="quiz-box" id="quizBox">
     <h3>🧠 Story Quiz</h3>
-    <p class="quiz-sub">See how well you remember Arjun's story — pick the right answer for each!</p>
+    <p class="quiz-sub">See how well you remember Gopal's story — pick the right answer for each!</p>
     <div id="quizQuestions"></div>
     <div class="quiz-result" id="quizResult">
       <h4 id="quizResultTitle"></h4>
@@ -391,29 +406,29 @@
 <script>
 const quizData = [
   {
-    q: "What was Arjun carrying in his cloth bundle?",
-    opts: ["A handful of berries", "One roti wrapped in a banana leaf", "A golden coin", "A gift for his grandmother"],
-    correct: 1
+    q: "What did Gopal's mother pack for him?",
+    opts: ["One roti wrapped in a banana leaf", "A handful of jamuns", "A golden coin", "A gift for Daadima"],
+    correct: 0
   },
   {
-    q: "Who did Arjun meet under the peepal tree?",
-    opts: ["A young boy his age", "A travelling musician", "An old woman who had not eaten since yesterday", "A squirrel with a berry"],
+    q: "Who did Gopal meet under the peepal tree?",
+    opts: ["A young boy his age", "A travelling musician", "A squirrel with a jamun", "An old woman who had not eaten since yesterday"],
+    correct: 3
+  },
+  {
+    q: "What did Gopal give to the old woman?",
+    opts: ["Water from his bottle", "His walking stick", "His only roti", "A ride to Daadima's house"],
     correct: 2
   },
   {
-    q: "What did Arjun give to the old woman?",
-    opts: ["Water from his bottle", "His only roti", "His walking stick", "A ride to his grandmother's house"],
+    q: "What did the squirrel drop for Gopal under the jamun tree?",
+    opts: ["A leaf", "Jamuns", "A nut", "A flower"],
     correct: 1
   },
   {
-    q: "What did the squirrel bring to Arjun after he gave away his roti?",
-    opts: ["A leaf", "A nut", "Berries", "A flower"],
-    correct: 2
-  },
-  {
-    q: "What did Arjun's grandmother's hug smell like?",
-    opts: ["Fresh bread and honey", "Cardamom and old stories", "Soap and flowers", "Tea and biscuits"],
-    correct: 1
+    q: "What does seva mean?",
+    opts: ["Saving food for later", "Walking a long road", "Sharing only when you have plenty", "Serving others without wanting anything back"],
+    correct: 3
   }
 ];
 const emojis = ['🌾', '🟠', '🔴', '🐿️', '🌸'];
@@ -473,7 +488,7 @@ function checkQuizComplete() {
   if (correct === total) {
     result.classList.add('perfect', 'show');
     title.textContent = '🎉 Perfect! All correct!';
-    msg.textContent = 'You listened so well! Arjun would be proud of you. 🌳';
+    msg.textContent = 'You listened so well! Gopal would be proud of you. 🌳';
   } else if (correct >= 3) {
     result.classList.add('good', 'show');
     title.textContent = `🌟 ${correct}/${total} — Great job!`;

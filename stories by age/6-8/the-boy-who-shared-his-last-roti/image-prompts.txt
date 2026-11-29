@@ -1,24 +1,32 @@
-THE BOY WHO SHARED HIS LAST ROTI — Image Prompts
+THE BOY WHO SHARED HIS ONLY ROTI — Image Prompts
 ===================================================
-A StoryVeda tale · Ages 5–8 · Values: Generosity · Seva · Gratitude
-Generate 1 image per scene. Style: flat illustrated children's book with soft watercolour textures, rich saffron-terracotta-indigo palette, no text.
 
----
+SHARED STYLE (applies to all four images)
+Flat children's-book watercolour illustration, soft paper texture, warm saffron, terracotta and indigo palette, gentle expressions, no text or words inside the image.
+
+CHARACTER continuity
+- Gopal: Indian boy about seven, dark eyes, simple cream cotton kurta, barefoot, carrying a small cloth bag. Show him the same way in every scene.
+- Old woman: elderly Indian woman, white saree, silver bangles, tired but kind face.
+- Daadima: elderly Indian woman, yellow saree, warm welcoming smile.
+
 Scene 1 — The Long, Dusty Road
----
-Warm golden-hour Indian village landscape, a young boy around 7 years old with dark eyes and simple cotton kurta, walking barefoot along a dusty ochre path lined with neem trees, carrying a small cloth bundle tied at the end of a stick, expression hopeful and gentle, style flat illustrated children's book with soft watercolour textures, rich saffron and terracotta palette, no text
+------------------------------
+Golden-hour Indian village landscape. Gopal walks barefoot along a dusty ochre path lined with neem trees, carrying a small cloth bag tied to a stick over his shoulder. He looks hopeful but tired. Wide view, warm saffron and terracotta tones.
 
----
 Scene 2 — The Old Woman Under the Tree
----
-An elderly Indian woman with a white saree and silver bangles sitting under a large peepal tree, looking tired and frail, a clay pot beside her, dappled afternoon light filtering through leaves, a young boy approaching with curiosity and care, soft watercolour children's book illustration, warm amber and sage green tones, gentle and compassionate mood, no text
+--------------------------------------
+A shady peepal tree (sacred fig with heart-shaped leaves) beside a village road. The old woman in her white saree sits on a flat stone, tired, with a clay pot beside her. Gopal stands in front of her, holding out a small roti wrapped in a banana leaf. Dappled afternoon light, warm amber and sage tones.
 
----
-Scene 3 — The Gift That Came Back
----
-Same young Indian boy sitting under the peepal tree resting, a small brown squirrel approaching him holding a wild berry in its mouth, golden late afternoon light, nearby a flowering champa tree drops blossoms at his feet, sense of quiet wonder and magic, soft flat children's book watercolour illustration, amber warm tones with touches of pink and green, joyful and peaceful atmosphere, no text
+Scene 3 — The Jamun Tree
+------------------------
+Gopal sits alone in the shade of a jamun tree heavy with small dark-purple fruits. A squirrel on the branch above drops one fruit toward his lap; another fruit already rests on his knees. His fingertips are stained purple. An open little cloth bag beside him holds more jamuns. Warm late-afternoon light. No other trees in frame.
 
----
-Scene 4 — Grandmother's Door
----
-A cosy Indian village home at twilight, warm oil lamp glowing in the doorway, a plump elderly woman in a yellow saree with open arms welcoming a young boy who is running toward her, marigold garlands on the door frame, fireflies beginning to appear in the garden, soft watercolour children's book illustration, deep turmeric yellow and indigo evening palette, feeling of homecoming and love, no text
+Scene 4 — Daadima's Door
+------------------------
+Gopal stands in a glowing village doorway at twilight, holding out his open little cloth bag full of shiny purple jamuns to Daadima. Daadima, in her yellow saree, smiles with delight. Marigold garlands hang above the door, an oil lamp glows, fireflies appear in the garden. Turmeric yellow and indigo evening palette.
+
+FILENAMES
+scene1-dusty-road.jpg
+scene2-old-woman.jpg
+scene3-squirrel-jamuns.jpg
+scene4-daadima-door.jpg

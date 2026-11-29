@@ -14,8 +14,8 @@ StoryVedaLocal/
 │   │   ├── why-the-river-sings.html  ⏳ Coming Soon
 │   │   └── why-the-river-sings/      (prompts only)
 │   ├── 6-8/
-│   │   ├── the-boy-who-shared-his-last-roti.html  ⏳ Coming Soon
-│   │   ├── the-boy-who-shared-his-last-roti/      (prompts only)
+│   │   ├── the-boy-who-shared-his-last-roti.html  ✅ Live
+│   │   ├── the-boy-who-shared-his-last-roti/      (4 scene images + prompts)
 │   │   ├── prahlad-and-the-pillar-of-fire.html    ⏳ Coming Soon
 │   │   └── prahlad-and-the-pillar-of-fire/        (prompts only)
 │   └── 9-10/
@@ -35,7 +35,7 @@ StoryVedaLocal/
 - **Arjuna's Doubt**: Deep purple/gold cinematic palette
 - **Images**: Generated via Google Flow, stored in story's image folder, referenced with relative paths
 - **Text under images**: Enlarged font (1.05rem) for important dialogue placed inside story-moment divs
-- **Homepage**: Only Sun and Arjuna are clickable; 4 others show "Coming Soon" badge
+- **Homepage**: Sun, Roti and Arjuna are clickable; 3 others show "Coming Soon" badge
 
 ## Tech Stack
 - Static HTML + inline CSS + vanilla JS
@@ -50,7 +50,7 @@ StoryVedaLocal/
 |---|-------|----------|------|--------|-------|
 | 1 | The Sun Wakes Up | Mantra | 3-6 | ✅ Live | 6 images, pinkish-yellow theme |
 | 2 | Why the River Sings | Nature | 4-7 | ⏳ Coming Soon | Prompts ready |
-| 3 | The Boy Who Shared His Last Roti | Values | 5-8 | ⏳ Coming Soon | Prompts ready |
+| 3 | The Boy Who Shared His Only Roti | Values | 5-8 | ✅ Live | 4 images, saffron/amber theme |
 | 4 | Prahlad and the Pillar of Fire | Puranas | 6-10 | ⏳ Coming Soon | Prompts ready |
 | 5 | Arjuna's Doubt | Mahabharata | 7-10 | ✅ Live | 5 images, cinematic theme |
 | 6 | King Harishchandra's Promise | Dharma | 8-10 | ⏳ Coming Soon | Prompts ready |
@@ -68,8 +68,16 @@ StoryVedaLocal/
 - Removed duplicate line "The sky was fully golden now" from Scene 3 start
 - Cleaned up old image files
 
+## Recent Changes (November 28, 2026)
+- The Boy Who Shared His Only Roti: story rewritten with Gopal travelling to Daadima's, the old woman under a peepal tree, a second jamun tree farther down the road, a clearer ending and the Gita sholka closing the moral
+- Homepage card activated; read time corrected to 4–5 min; blurb matched to the story
+- Scene 3 retitled "The Jamun Tree" so the fruit reads as kindness, not a reward; quiz question 5 now tests seva instead of hug trivia
+- Story now uses a little cloth bag: it holds the roti first, then the jamuns Gopal brings to Daadima
+- Scene 3 adds "Soon the ground under the tree was dotted with them" so the bagful is believable; Scene 4 ends with the purple-tongue joke before the moral
+- Quiz Q1 now asks what Gopal's mother packed, so jamuns are not also a correct answer; talk question 2 now asks who the child would save something special for
+- 4 final images added with the exact filenames; all four verified loading at 2752×1536 with no caption fallbacks showing
+
 ## Next Tasks
-1. Generate images for remaining 4 stories (River, Roti, Prahlad, Harishchandra)
-2. Insert images into those story pages
-3. Activate them on homepage (remove "Coming Soon" status)
-4. Add audio (TTS) — Google Cloud TTS free tier or OpenAI TTS discussed
+1. Generate images for Prahlad and Harishchandra; River is on hold
+2. Insert images and activate those homepage cards
+3. Add audio (TTS) — Google Cloud TTS free tier or OpenAI TTS discussed
