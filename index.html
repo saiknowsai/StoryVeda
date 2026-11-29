@@ -397,7 +397,7 @@
     </div>
     <div class="stories-grid" id="storyGrid">
 
-      <a class="story-card mantra active" data-age="3-5" href="stories by age/3-5/the-sun-wakes-up.html">
+      <a class="story-card mantra active" data-age="3-5 6-8" href="stories by age/3-5/the-sun-wakes-up.html">
         <div class="story-thumb">
           <span class="story-thumb-label">Mantra</span>
           <span class="story-new-badge">New!</span>
@@ -413,7 +413,7 @@
         </div>
       </a>
 
-      <a class="story-card nature active" data-age="3-5" href="stories by age/3-5/why-the-river-sings.html">
+      <a class="story-card nature active" data-age="3-5 6-8" href="stories by age/3-5/why-the-river-sings.html">
         <div class="story-thumb">
           <span class="story-thumb-label">Nature</span>
           <span class="story-new-badge">New!</span>
@@ -421,7 +421,7 @@
         </div>
         <div class="story-body">
           <h3>Why the River Sings</h3>
-          <p>Ganga came down from the heavens with a song. But why does she sing? A story of love, care and the sacred earth.</p>
+          <p>Indu heard a hum in the river every morning. Amma said it was Ganga's song — the song of a river who came down to bring one family peace, and stayed to bring life to all.</p>
           <div class="story-meta">
             <span class="story-age">Ages 4–7</span>
             <span class="story-read">Read →</span>
@@ -429,7 +429,7 @@
         </div>
       </a>
 
-      <a class="story-card values active" data-age="6-8" href="stories by age/6-8/the-boy-who-shared-his-last-roti.html">
+      <a class="story-card values active" data-age="3-5 6-8" href="stories by age/6-8/the-boy-who-shared-his-last-roti.html">
         <div class="story-thumb">
           <span class="story-thumb-label">Values</span>
           <span class="story-new-badge">New!</span>
@@ -437,7 +437,7 @@
         </div>
         <div class="story-body">
           <h3>The Boy Who Shared His Only Roti</h3>
-          <p>Gopal walks alone to his grandmother's house with one roti. On the way, he meets someone hungrier than him — and discovers what giving really feels like.</p>
+          <p>Gopal is walking to his grandmother's house alone for the first time. He has one roti, a long road, and a day full of surprises.</p>
           <div class="story-meta">
             <span class="story-age">Ages 5–8</span>
             <span class="story-read">Read →</span>
@@ -445,7 +445,7 @@
         </div>
       </a>
 
-      <div class="story-card puranas coming" data-age="6-8">
+      <div class="story-card puranas coming" data-age="6-8 9-10">
         <div class="story-thumb">
           <span class="story-thumb-label">Puranas</span>
           <span class="story-new-badge">Coming Soon</span>
@@ -453,7 +453,7 @@
         </div>
         <div class="story-body">
           <h3>Prahlad and the Pillar of Fire</h3>
-          <p>A young devotee's faith was stronger than a king's fury. A timeless story of love, trust and the power of a pure heart.</p>
+          <p>A boy refused to stop loving. His father refused to understand. But faith burns brighter than any fire.</p>
           <div class="story-meta">
             <span class="story-age">Ages 6–10</span>
             <span class="coming-badge">✨ Coming Soon</span>
@@ -461,7 +461,7 @@
         </div>
       </div>
 
-      <a class="story-card mahabharata active" data-age="7-10" href="stories by age/9-10/arjunas-doubt.html">
+      <a class="story-card mahabharata active" data-age="6-8 9-10" href="stories by age/9-10/arjunas-doubt.html">
         <div class="story-thumb">
           <span class="story-thumb-label">Mahabharata</span>
           <span class="story-new-badge">New!</span>
@@ -477,7 +477,7 @@
         </div>
       </a>
 
-      <div class="story-card dharma coming" data-age="9-10">
+      <div class="story-card dharma coming" data-age="6-8 9-10">
         <div class="story-thumb">
           <span class="story-thumb-label">Dharma</span>
           <span class="story-new-badge">Coming Soon</span>
@@ -485,7 +485,7 @@
         </div>
         <div class="story-body">
           <h3>King Harishchandra's Promise</h3>
-          <p>He lost everything — his kingdom, his family, his name. But one thing he never lost: the truth. A story of unbreakable dharma.</p>
+          <p>He lost everything — his kingdom, his family, his freedom — because he refused to break his word. A timeless story of truth that triumphs over all.</p>
           <div class="story-meta">
             <span class="story-age">Ages 8–10</span>
             <span class="coming-badge">✨ Coming Soon</span>
@@ -538,7 +538,7 @@ function closeMenu() { document.getElementById('mobileMenu').classList.remove('o
 function subscribeEmail() {
   const input = document.getElementById('emailInput');
   if (input.value && input.value.includes('@')) {
-    alert('🙏 Welcome to the StoryVeda family! Your first story is on its way.');
+    alert('🙏 Thank you! Email sign-up is coming soon.');
     input.value = '';
   } else {
     alert('Please enter a valid email address.');
@@ -553,7 +553,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 function filterAge(age) {
   document.querySelectorAll('.age-filter').forEach(b => b.classList.toggle('active', b.dataset.age === age));
   document.querySelectorAll('.story-card').forEach(c => {
-    if (age === 'all' || c.dataset.age === age) {
+    const cardAges = c.dataset.age.split(' ');
+    if (age === 'all' || cardAges.includes(age)) {
       c.style.display = 'block';
     } else {
       c.style.display = 'none';

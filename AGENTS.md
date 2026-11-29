@@ -47,6 +47,7 @@ StoryVedaLocal/
 - Homepage sections: `#home`, `#why`, `#stories`, `#about`, `#connect`
 - Story nav back-links: `../../index.html#stories`
 - Subscribe link: `index.html#connect`
+- Homepage age filter supports multiple buckets per tile via space-separated `data-age` values (e.g. `3-5 6-8`), so labels like ages 4–7 appear under both relevant filters
 - Sun Wakes Up, Why the River Sings, The Boy Who Shared His Only Roti and Arjuna's Doubt are clickable; others marked "Coming Soon"
 
 ## Live Stories (4/6)
