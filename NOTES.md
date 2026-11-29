@@ -37,6 +37,7 @@ StoryVedaLocal/
 - **Text under images**: Enlarged font (1.05rem) for important dialogue placed inside story-moment divs
 - **Homepage**: Sun, River, Roti and Arjuna are clickable; 2 others show "Coming Soon" badge
 - **Age filter**: Tiles can belong to multiple buckets (`data-age="3-5 6-8"`), so age labels like 4–7 appear under both relevant filters
+- **Planned access model (not implemented)**: 2 stories per category free; remaining stories unlocked by free Google sign-in; Kit newsletter for updates only; audio and printables paid
 
 ## Tech Stack
 - Static HTML + inline CSS + vanilla JS

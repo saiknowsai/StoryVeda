@@ -60,6 +60,12 @@ StoryVedaLocal/
 5. **Prahlad and the Pillar of Fire** — Puranas · ages 6-10 · faith
 6. **King Harishchandra's Promise** — Dharma · ages 8-10 · truth
 
+## Planned Access Model (not yet implemented)
+- 2 stories per category free without sign-in
+- Remaining stories unlocked by free Google sign-in (Phase 1 Firebase Auth)
+- Kit newsletter is for updates only; it does not gate pages
+- Audio (including SK-recorded Sanskrit/mantra lines) and printables are paid extras
+
 ## Image Naming Convention
 - `scene{N}-{description}.jpg` — one per scene, stored in story's image folder
 - Arjuna uses spaces in filenames: `scene1-armies final.jpg` etc.
