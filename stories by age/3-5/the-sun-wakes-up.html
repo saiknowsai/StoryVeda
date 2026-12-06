@@ -155,14 +155,17 @@
 
   /* ILLUSTRATED MOMENT */
   .story-moment {
-    border-radius: var(--radius); padding: 3rem 2rem;
-    text-align: center; margin: 2.5rem 0;
+    text-align: center; margin: 2rem 0;
+  }
+  .story-moment.image-missing {
+    border-radius: var(--radius); padding: 1.5rem;
     background: linear-gradient(135deg, #fce4ec 0%, #fff4d6 100%);
     border: 1px solid rgba(212,112,138,0.2);
   }
-  .story-moment .moment-emoji { font-size: 5rem; display: block; margin-bottom: 1rem; }
-  .story-moment img { width: 100%; max-width: 500px; border-radius: 16px; margin-bottom: 1rem; box-shadow: 0 4px 20px rgba(0,0,0,0.3); height: auto; }
-  .story-moment p { color: var(--text-muted); font-size: 1.05rem; max-width: 400px; margin: 1rem auto 0; }
+  .story-moment img { width: 100%; max-width: 100%; border-radius: 16px; display: block; margin: 0 auto; box-shadow: 0 6px 24px rgba(120,60,80,0.18); height: auto; }
+  .story-moment .illustration-note { display: none; color: var(--text-muted); font-size: 0.95rem; font-style: italic; max-width: 420px; margin: 0.75rem auto 0; line-height: 1.6; }
+  .story-moment.image-missing .illustration-note { display: block; }
+  .story-moment p { color: var(--text-muted); font-size: 1.05rem; max-width: 480px; margin: 1rem auto 0; }
 
   /* VALUE LEARNED */
   .value-box {
