@@ -10,9 +10,18 @@
 `https://saiknowsai.github.io/StoryVeda/`
 
 ## Git
-- Path: `C:\Users\sweth\AppData\Local\GitHubDesktop\app-3.5.12\resources\app\git\cmd\git.exe`
+- `git` is not on PATH; use GitHub Desktop's bundled copy.
+- Current path: `C:\Users\sweth\AppData\Local\GitHubDesktop\app-3.7.1\resources\app\git\cmd\git.exe`
+- This path changes when GitHub Desktop updates. If missing, locate it with:
+  `Get-ChildItem "C:\Users\sweth\AppData\Local\GitHubDesktop" -Recurse -Filter git.exe`
 - User: saiknowsai
 - Repo: https://github.com/saiknowsai/StoryVeda (public)
+- Last project-code commit: `affd191` (30 Nov 2026)
+
+## Session / Handoff Docs
+- `AGENTS.md` (this file) — project context for any AI session
+- `NOTES.md` — project status, changelog, next tasks
+- `C:\Users\sweth\.opencode\plan\storyveda-reset-plan.md` — decision log and current open questions (outside the repo, not committed)
 
 ## File Structure
 ```

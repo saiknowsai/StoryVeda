@@ -90,3 +90,14 @@ StoryVedaLocal/
 1. Generate images for Prahlad and Harishchandra
 2. Insert images and activate those homepage cards
 3. Add audio (TTS) — Google Cloud TTS free tier or OpenAI TTS discussed
+
+## Current Status (December 6, 2026)
+- Repo was clean and pushed at the start of this session; last project-code commit is `affd191` (30 Nov 2026).
+- **Phase 0 is not closed yet.** Everything is done except the final subscribe decision.
+- The subscribe form is still fake; its alert now says “🙏 Thank you! Email sign-up is coming soon.”
+- Homepage hero still says “Free Monthly Story 📖” and the connect section still says “A free story every month” / “Sign up and we'll send you…”. SK called this misleading.
+- Open decision: keep the honest alert, remove/disable the fake form, or wire a real Kit (ConvertKit) embed.
+- Kit is recommended but **not formally chosen**; no account or form exists yet.
+- No email service, sign-in, child profiles, gating, audio or printables exist yet.
+- 6 Dec 2026 session: no website code changed — only OpenCode V2 session behaviour was discussed, and these handoff notes were refreshed.
+- Full decision log: `C:\Users\sweth\.opencode\plan\storyveda-reset-plan.md`
